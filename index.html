@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JG Event Center — Home</title>
+  <meta name="description" content="JG Event Center — upcoming events, venues, and more." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23A00020'/><text x='50' y='60' font-size='50' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>E</text></svg>">
+
+  <!-- Link to your working styles and script -->
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" aria-hidden="true">
+    <svg class="loader-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+      <rect width="100" height="100" rx="20" fill="#A00020" opacity="0.08" />
+      <text x="50" y="62" text-anchor="middle" font-size="44" fill="#fff" font-family="Segoe UI, Arial" font-weight="700">JG</text>
+    </svg>
+    <div class="spinner" aria-hidden="true"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="JG Event Center Home">JG Event Center</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="nav" aria-hidden="true">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="venues.html">Venues</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <h1>Where Moments Become Memories</h1>
+          <p class="subtle lead">
+            Welcome to JG Event Center — your space for concerts, talks, and community gatherings. 
+            Discover upcoming events or book a venue.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary" href="events.html">Explore Events</a>
+            <a class="btn ghost" href="venues.html">Our Venues</a>
+          </div>
+        </div>
+
+        <!-- Hero Image Card -->
+        <div class="hero-card reveal">
+          <article class="featured">
+            <img src="Rave-Party.png" />
+            <div class="featured-body">
+            <small class="muted">Featured</small>
+            <h3>Summer Music Palooza</h3>
+            <p>Saturday • Jul 18 • 7:00 PM</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="container highlights">
+      <h2 class="section-title reveal">Upcoming Highlights</h2>
+      <div class="cards-grid">
+        <article class="event-card reveal" id="local-artist">
+          <img src="Local-Artists.png" loading="lazy">
+          <div class="meta">Aug 14 • 6:30 PM</div>
+          <h3>Local Artist Night</h3>
+          <p class="muted">Indie musicians and open stage.</p>
+          <a class="btn small" href="events.html#local-artist">Details</a>
+        </article>
+
+        <article class="event-card accent reveal" id="the-dark-lord-conference">
+          <img src="The-Dark-Lord.png" loading="lazy" />
+          <div class="meta">Sep 13 • 10:00 AM</div>
+          <h3>The Dark Lord Conference</h3>
+          <p class="muted">Workshops, stalls, competitions, and prizes.</p>
+          <a class="btn small" href="events.html#the-dark-lord-conference">Details</a>
+        </article>
+
+        <article class="event-card reveal" id="horror-comedy-night">
+          <img src="Halloween-Party.png" loading="lazy"/>
+          <div class="meta">Oct 4 • 8:00 PM</div>
+          <h3>Horror Comedy Night</h3>
+          <p class="muted">Costume contest, haunted house, and shows.</p>
+          <a class="btn small" href="events.html#horror-comedy-night">Details</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container about-snip reveal">
+      <div class="split">
+        <div>
+          <h2>About Us</h2>
+          <p>We bring people together — hosting events that inspire, entertain, and educate. Learn about our mission and team.</p>
+          <a class="btn" href="about.html">Learn More</a>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong>120+</strong>
+            <div class="muted">Events / year</div>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <div class="muted">Venues</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year></span> JG Event Center — All rights reserved.</p>
+      <div class="socials" aria-hidden="true">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>

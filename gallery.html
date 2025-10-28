@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JG Event Center — Gallery</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FF5A5F'/><text x='50' y='60' font-size='50' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>E</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div id="loader" aria-hidden="true">
+    <svg class="loader-logo" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="20" fill="#fff" opacity="0.06"/><text x="50" y="62" text-anchor="middle" font-size="44" fill="#fff">JG</text></svg>
+    <div class="spinner" aria-hidden="true"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">JG Event Center</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="nav" aria-hidden="true">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="venues.html">Venues</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container page-intro reveal">
+      <h1>Past Events — Gallery</h1>
+      <p class="lead subtle">A selection of moments from our past events. Click to enlarge.</p>
+    </section>
+
+    <section class="container gallery reveal">
+      <div class="gallery-grid">
+        <figure class="gallery-item"><img src="Otaku-Con.png" alt="Otaku Con" data-full="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?w=1600&q=80&auto=format&fit=crop"></figure>
+        <figure class="gallery-item"><img src="Outdoor-Concert.png" alt="Outdoor Concert" data-full="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600&q=80&auto=format&fit=crop"></figure>
+        <figure class="gallery-item"><img src="Workshops.png" alt="Workshop session" data-full="https://images.unsplash.com/photo-1515165562835-cb3a1975d7b9?w=1600&q=80&auto=format&fit=crop"></figure>
+        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=800&q=60&auto=format&fit=crop" alt="Crowd dancing" data-full="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=1600&q=80&auto=format&fit=crop"></figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year></span> JG Event Center</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>

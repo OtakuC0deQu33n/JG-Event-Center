@@ -1,0 +1,437 @@
+/* ==============================
+   DARK MODE GLASS THEME
+   Polished for Event Center
+============================== */
+:root {
+  --primary: #b22222; /* Crimson accent */
+  --bg-dark: #0d0d0d;
+  --bg-glass: rgba(255, 255, 255, 0.05);
+  --light: #f9f9f9;
+  --muted: #aaa;
+  --radius: 12px;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  --blur: blur(10px);
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--light);
+  background: linear-gradient(180deg, #0a0a0a, #1a1a1a);
+  line-height: 1.6;
+}
+
+/* ==============================
+   HEADER
+============================== */
+.site-header {
+  background: rgba(20, 20, 20, 0.7);
+  backdrop-filter: var(--blur);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+  text-shadow: 0 0 10px rgba(178, 34, 34, 0.5);
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--light);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--primary);
+  text-shadow: 0 0 10px var(--primary);
+}
+
+/* Menu toggle (mobile) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: var(--light);
+  border-radius: 3px;
+}
+
+/* ==============================
+   PAGE INTRO
+============================== */
+.page-intro {
+  text-align: center;
+  padding: 5rem 1.5rem 3rem;
+}
+
+.page-intro h1 {
+  font-size: 2.8rem;
+  color: var(--primary);
+  text-shadow: 0 0 15px rgba(178, 34, 34, 0.6);
+}
+
+.page-intro p.lead {
+  max-width: 600px;
+  margin: 1rem auto;
+  color: var(--muted);
+}
+
+
+/* ==============================
+   EVENTS SECTION
+============================== */
+.section-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--light);
+}
+
+.events-list {
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.event-card {
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(178, 34, 34, 0.6);
+}
+
+.event-card .meta {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.event-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.event-card .muted {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(178, 34, 34, 0.3);
+}
+
+.btn:hover {
+  background: #a11f1f;
+  box-shadow: 0 0 15px rgba(178, 34, 34, 0.6);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn.small {
+  font-size: 0.8rem;
+  padding: 0.4rem 0.8rem;
+}
+
+/* ==============================
+   SCHEDULE GRID
+============================== */
+.schedule {
+  padding: 3rem 1rem;
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur);
+  margin-top: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 1200px;
+  margin-inline: auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.schedule-head {
+  font-weight: bold;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.7rem;
+  border-radius: var(--radius);
+  box-shadow: 0 0 15px rgba(178, 34, 34, 0.4);
+}
+
+.cell,
+.time-col {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  box-shadow: inset 0 0 3px rgba(255, 255, 255, 0.1);
+}
+
+.time-col {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* ==============================
+   MODAL
+============================== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal[aria-hidden="false"] {
+  display: flex;
+}
+
+.modal-content {
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.8rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: rgba(20, 20, 20, 0.8);
+  margin-top: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: var(--blur);
+}
+
+.footer-inner p {
+  color: var(--muted);
+}
+
+/* ==============================
+   BACK TO TOP
+============================== */
+.back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #f9f9f9;
+  color: var(--primary);
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.back-to-top.show {
+  opacity: 1;
+}
+
+/* ==============================
+   LOADER
+============================== */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #f9f9f9;
+  color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 3000;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+#loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader-logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+.spinner {
+  border: 3px solid rgba(178, 34, 34, 0.2);
+  border-top: 3px solid var(--primary);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 768px) {
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    background: rgba(20, 20, 20, 0.9);
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 1rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav.open ul {
+    display: flex;
+  }
+
+  .schedule-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==============================
+   DYNAMIC BACKGROUND ANIMATION
+============================== */
+body {
+  background: linear-gradient(-45deg, #0a0a0a, #1a1a1a, #2a0000, #3b0000);
+  background-size: 400% 400%;
+  animation: bgShift 20s ease infinite;
+}
+
+@keyframes bgShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ==============================
+   PARALLAX FLOAT EFFECT
+============================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Optional smooth scroll reveal on cards and sections */
+.event-card,
+.schedule,
+.page-intro,
+.section-title {
+  will-change: transform, opacity;
+}

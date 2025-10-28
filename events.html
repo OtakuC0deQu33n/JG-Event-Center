@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JG Event Center - Events & Schedule</title>
+  <meta name="description" content="Browse upcoming events and weekly schedules at JG Event Center." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FF5A5F'/><text x='50' y='60' font-size='50' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>E</text></svg>" />
+  <!-- Correct CSS path -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Ensure JS loads after content -->
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <!-- ======= LOADER ======= -->
+  <div id="loader">
+    <svg class="loader-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+      <rect width="100" height="100" rx="20" fill="#fff" opacity="0.1" />
+      <text x="50" y="60" text-anchor="middle" font-size="48" fill="#fff" font-family="Segoe UI, Arial" font-weight="700">JG</text>
+    </svg>
+    <div class="spinner"></div>
+  </div>
+
+  <!-- ======= HEADER ======= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">JG Event Center</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html" class="active">Events & Schedule</a></li>
+          <li><a href="venues.html">Venues</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======= MAIN CONTENT ======= -->
+  <main>
+    <!-- Intro -->
+    <section class="container page-intro">
+      <h1 class="reveal">Events & Schedule</h1>
+      <p class="lead">Browse upcoming events and see our weekly schedule below. Click any event card for more details.</p>
+      <!-- Demo Image -->
+      <img src="Event-Banner.png" alt="Event Center Banner" class="intro-banner" />
+    </section>
+
+    <!-- Events -->
+    <section class="container events-list">
+      <h2 class="section-title">Upcoming Events</h2>
+      <div class="cards-grid">
+        <article id="local-artist" class="event-card" tabindex="0"
+          data-event='{"title":"Local Artist Night","desc":"Indie musicians and open stage.","time":"Aug 14 • 6:30 PM","loc":"Main Hall"}'>
+          <img src="Local-Artists.png" class="event-img" alt="Local Artists Night" />
+          <div class="meta">Aug 14 • 6:30 PM</div>
+          <h3>Local Artist Night</h3>
+          <p class="muted">Indie musicians and open stage.</p>
+          <button class="btn small js-open-event">View</button>
+        </article>
+
+        <article id="dark-lord" class="event-card accent" tabindex="0"
+          data-event='{"title":"The Dark Lord Conference","desc":"The convention of the year. Workshops, stalls, and activities — plus competitions with prizes presented by The Dark Lord themselves.","time":"Sep 13 • 10:00 AM","loc":"Outdoor Plaza"}'>
+          <img src="The-Dark-Lord.png" class="event-img" alt="The Dark Lord Conference">
+          <div class="meta">Sep 13 • 10:00 AM</div>
+          <h3>The Dark Lord Conference</h3>
+          <p class="muted">The convention of the year.</p>
+          <button class="btn small js-open-event">View</button>
+        </article>
+
+        <article id="comedy-night" class="event-card" tabindex="0"
+          data-event='{"title":"Horror Comedy Night","desc":"Stand-up with local talents, costume contests, haunted house, and more!","time":"Oct 4 • 8:00 PM","loc":"Black Box Theater"}'>
+          <img src="Halloween-Party.png" class="event-img" alt="Horror Comedy Night" />
+          <div class="meta">Oct 4 • 8:00 PM</div>
+          <h3>Horror Comedy Night</h3>
+          <p class="muted">Laughs, scares, and surprises!</p>
+          <button class="btn small js-open-event">View</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="container schedule">
+      <h2 class="section-title">Weekly Schedule</h2>
+      <div class="schedule-grid" role="table" aria-label="Weekly event schedule">
+        <div class="schedule-head">Time</div>
+        <div class="schedule-head">Mon</div>
+        <div class="schedule-head">Tue</div>
+        <div class="schedule-head">Wed</div>
+        <div class="schedule-head">Thu</div>
+        <div class="schedule-head">Fri</div>
+        <div class="schedule-head">Sat</div>
+        <div class="schedule-head">Sun</div>
+
+        <div class="time-col">10:00 AM</div>
+        <div class="cell">Yoga<br><small class="muted">Studio A</small></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell">Workshop<br><small class="muted">Room 2</small></div>
+        <div class="cell"></div>
+        <div class="cell">Community Fair (monthly)</div>
+        <div class="cell"></div>
+
+        <div class="time-col">6:00 PM</div>
+        <div class="cell">Local Artist Night</div>
+        <div class="cell"></div>
+        <div class="cell">Open Mic</div>
+        <div class="cell"></div>
+        <div class="cell">Comedy Night</div>
+        <div class="cell">Evening Concert</div>
+        <div class="cell"></div>
+
+        <div class="time-col">8:00 PM</div>
+        <div class="cell">Evening Concert</div>
+        <div class="cell">Film Screening</div>
+        <div class="cell"></div>
+        <div class="cell">Speaker Series</div>
+        <div class="cell"></div>
+        <div class="cell">Late-night Jam</div>
+        <div class="cell"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======= MODAL ======= -->
+  <div id="eventModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="eventModalTitle">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close event details">×</button>
+      <h3 id="eventModalTitle"></h3>
+      <p id="ModalTime" class="muted"></p>
+      <p id="ModalLoc" class="muted"></p>
+      <p id="ModalDesc"></p>
+      <div class="modal-actions">
+        <a href="contact.html" class="btn">Book/Inquire</a>
+        <button class="btn ghost modal-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-events"></span> JG Event Center - All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- Removed duplicate script path -->
+  <script>
+    // Ensure footer year updates
+    document.getElementById("year-events").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
